@@ -1,4 +1,4 @@
-Controllo UTC: 2026-12-03T02:22:22.158352+00:00
+Controllo UTC: 2026-12-04T04:20:47.942696+00:00
 Siti controllati: 30
 Siti saltati perché in blacklist manuale: 4
 OK: 17
@@ -9,17 +9,17 @@ Soglia auto-esclusione: 2 errori tecnici consecutivi
 Nota: il risultato dipende dalla rete del runner GitHub e può differire da quello visibile in Italia.
 
 Anomalie rilevate:
-- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 44)
-- [ERRORE] https://guardoserie.rent — timeout oltre 12 secondi (errori consecutivi: 62)
+- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 45)
+- [ERRORE] https://guardoserie.rent — timeout oltre 12 secondi (errori consecutivi: 63)
 - [ATTENZIONE] https://altadefinizionex.ink — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://altadefinizionex.pro — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://animeunity.cv — HTTP 403 (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.club — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.info — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.pro — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://eurostream.site — reindirizza verso eurostream.buzz (errori consecutivi: 0)
 - [ATTENZIONE] https://eurostreamings.guru — reindirizza verso eurostreamings.cc (errori consecutivi: 0)
 - [ATTENZIONE] https://guardaseriex.lol — reindirizza verso guardaseriex.bid (errori consecutivi: 0)
 - [ATTENZIONE] https://icv-api.vercel.app — HTTP 402 (errori consecutivi: 0)
 - [ATTENZIONE] https://streamingcommunityz.day — reindirizza verso streamingcommunityz.racing (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.llc — reindirizza verso streamingcommunityz.racing (errori consecutivi: 0)
 Stati tecnici preservati fuori dalle sorgenti: 2
