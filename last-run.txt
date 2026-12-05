@@ -1,4 +1,4 @@
-Aggiornamento UTC: 2026-12-04T04:20:34.808160+00:00
+Aggiornamento UTC: 2026-12-05T11:59:59.439031+00:00
 Sorgenti configurate: 4
 Sorgenti riuscite: 4
 Sorgenti non raggiungibili: 0
@@ -14,7 +14,7 @@ Protezione con lista precedente: no
 Siti sottoposti a controllo tecnico: 30
 Siti saltati perché in blacklist manuale: 4
 Avvisi tecnici: 11
-Errori tecnici: 2
+Errori tecnici: 3
 Domini auto-esclusi: 2
 Rapporto tecnico: site-health.txt
 Stati tecnici preservati fuori dalle sorgenti: 2
