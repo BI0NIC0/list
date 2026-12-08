@@ -1,21 +1,35 @@
-Controllo UTC: 2026-12-07T13:31:29.395820+00:00
-Siti controllati: 21
+Controllo UTC: 2026-12-08T14:29:48.297999+00:00
+Siti controllati: 32
 Siti saltati perché in blacklist manuale: 4
-OK: 12
-Attenzione: 8
-Errori: 1
-Domini auto-esclusi: 1
+OK: 9
+Attenzione: 20
+Errori: 3
+Domini auto-esclusi: 2
 Soglia auto-esclusione: 2 errori tecnici consecutivi
 Nota: il risultato dipende dalla rete del runner GitHub e può differire da quello visibile in Italia.
 
 Anomalie rilevate:
-- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 48)
+- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 49)
+- [ERRORE] https://guardoserie.rent — timeout oltre 12 secondi (errori consecutivi: 66)
+- [ERRORE] https://icv-api.vercel.app — HTTP 500 (errori consecutivi: 1)
+- [ATTENZIONE] https://altadefinizionex.center — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://altadefinizionex.ink — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://animeunity.cv — HTTP 403 (errori consecutivi: 0)
+- [ATTENZIONE] https://casa-cinema.best — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.club — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://cb01one.online — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.top — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://cine-blog01.one — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://eurostream.site — reindirizza verso eurostream.buzz (errori consecutivi: 0)
 - [ATTENZIONE] https://eurostreamings.cc — reindirizza verso eurostreamings.digital (errori consecutivi: 0)
-- [ATTENZIONE] https://guardaseriex.lol — reindirizza verso guardaseriex.bid (errori consecutivi: 0)
-- [ATTENZIONE] https://icv-api.vercel.app — HTTP 402 (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.day — reindirizza verso streamingcommunityz.racing (errori consecutivi: 0)
-Stati tecnici preservati fuori dalle sorgenti: 4
+- [ATTENZIONE] https://film-pertutti.shop — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://filmsenzalimit.uno — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://filmsenzalimiti.study — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://guardaseriex.bid — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://guardaseriex.blog — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://guardaseriex.lol — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://il-geniodellostreaming.one — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://streamingcommunityz.day — reindirizza verso streamingcommunityz.place (errori consecutivi: 0)
+- [ATTENZIONE] https://streamingcommunityz.llc — reindirizza verso streamingcommunityz.place (errori consecutivi: 0)
+- [ATTENZIONE] https://streamingcommunityz.racing — reindirizza verso streamingcommunityz.place (errori consecutivi: 0)
+Stati tecnici preservati fuori dalle sorgenti: 2
