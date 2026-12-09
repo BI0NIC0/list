@@ -1,20 +1,20 @@
-Aggiornamento UTC: 2026-12-08T14:29:34.823485+00:00
+Aggiornamento UTC: 2026-12-09T16:49:02.821964+00:00
 Sorgenti configurate: 4
 Sorgenti riuscite: 4
 Sorgenti non raggiungibili: 0
 Domini configurati in blacklist: 11
-Domini configurati in auto-esclusione: 3
+Domini configurati in auto-esclusione: 4
 Voci escluse dalla blacklist: 4
-Voci escluse automaticamente: 2
+Voci escluse automaticamente: 3
 Domini esclusi dalla blacklist: 1337x.to, guarda-serie.ovh, i5hs.k9vo.com, rargb.to
-Domini esclusi automaticamente: animeunity.so, guardoserie.rent
-Siti unici: 30
+Domini esclusi automaticamente: animeunity.so, guardoserie.rent, icv-api.vercel.app
+Siti unici: 26
 Ordinamento: alfabetico per dominio
 Protezione con lista precedente: no
-Siti sottoposti a controllo tecnico: 32
+Siti sottoposti a controllo tecnico: 29
 Siti saltati perché in blacklist manuale: 4
-Avvisi tecnici: 20
-Errori tecnici: 3
-Domini auto-esclusi: 2
+Avvisi tecnici: 14
+Errori tecnici: 4
+Domini auto-esclusi: 3
 Rapporto tecnico: site-health.txt
 Stati tecnici preservati fuori dalle sorgenti: 2
