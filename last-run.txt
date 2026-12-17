@@ -1,4 +1,4 @@
-Aggiornamento UTC: 2026-12-16T14:26:20.331308+00:00
+Aggiornamento UTC: 2026-12-17T09:54:51.721261+00:00
 Sorgenti configurate: 4
 Sorgenti riuscite: 4
 Sorgenti non raggiungibili: 0
