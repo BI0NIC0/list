@@ -1,26 +1,25 @@
-Controllo UTC: 2026-12-21T10:39:58.038512+00:00
+Controllo UTC: 2026-12-22T10:17:33.173256+00:00
 Siti controllati: 20
 Siti saltati perché in blacklist manuale: 4
-OK: 6
-Attenzione: 13
-Errori: 1
+OK: 7
+Attenzione: 11
+Errori: 2
 Domini auto-esclusi: 1
 Soglia auto-esclusione: 2 errori tecnici consecutivi
 Nota: il risultato dipende dalla rete del runner GitHub e può differire da quello visibile in Italia.
 
 Anomalie rilevate:
-- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 62)
+- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 63)
+- [ERRORE] https://eurostreaming.design — timeout oltre 12 secondi (errori consecutivi: 1)
 - [ATTENZIONE] https://altadefinizionex.press — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://casa-cinema.work — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.today — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.website — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cine-blog01.my — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://eurostream.buzz — HTTP 403 (errori consecutivi: 0)
 - [ATTENZIONE] https://filmsenzalimit.uno — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://guardaseriex.my — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://icv-api.vercel.app — HTTP 402 (errori consecutivi: 0)
 - [ATTENZIONE] https://il-geniodellostreaming.bid — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.eat — HTTP 403 (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.place — HTTP 403 (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingunity.day — HTTP 403 (errori consecutivi: 0)
+- [ATTENZIONE] https://streamingcommunityz.eat — reindirizza verso streamingcommunityz.gratis (errori consecutivi: 0)
+- [ATTENZIONE] https://streamingcommunityz.place — reindirizza verso streamingcommunityz.gratis (errori consecutivi: 0)
 Stati tecnici preservati fuori dalle sorgenti: 3
