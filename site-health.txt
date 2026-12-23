@@ -1,16 +1,15 @@
-Controllo UTC: 2026-12-22T10:17:33.173256+00:00
+Controllo UTC: 2026-12-23T10:06:58.096605+00:00
 Siti controllati: 20
 Siti saltati perché in blacklist manuale: 4
-OK: 7
+OK: 8
 Attenzione: 11
-Errori: 2
+Errori: 1
 Domini auto-esclusi: 1
 Soglia auto-esclusione: 2 errori tecnici consecutivi
 Nota: il risultato dipende dalla rete del runner GitHub e può differire da quello visibile in Italia.
 
 Anomalie rilevate:
-- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 63)
-- [ERRORE] https://eurostreaming.design — timeout oltre 12 secondi (errori consecutivi: 1)
+- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 64)
 - [ATTENZIONE] https://altadefinizionex.press — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://casa-cinema.work — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.today — protezione anti-bot (errori consecutivi: 0)
