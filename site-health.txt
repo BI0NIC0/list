@@ -1,27 +1,21 @@
-Controllo UTC: 2026-12-24T10:26:56.835124+00:00
-Siti controllati: 21
+Controllo UTC: 2026-12-25T10:38:08.153920+00:00
+Siti controllati: 18
 Siti saltati perché in blacklist manuale: 4
-OK: 6
-Attenzione: 14
+OK: 9
+Attenzione: 8
 Errori: 1
 Domini auto-esclusi: 1
 Soglia auto-esclusione: 2 errori tecnici consecutivi
 Nota: il risultato dipende dalla rete del runner GitHub e può differire da quello visibile in Italia.
 
 Anomalie rilevate:
-- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 65)
-- [ATTENZIONE] https://altadefinizionex.press — protezione anti-bot (errori consecutivi: 0)
+- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 66)
+- [ATTENZIONE] https://altadefinizionex.pw — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://casa-cinema.fun — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.life — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://cb01one.today — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cine-blog01.info — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://eurostream.buzz — HTTP 403 (errori consecutivi: 0)
 - [ATTENZIONE] https://filmsenzalimit.uno — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://guardaseriex.fun — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://guardaseriex.my — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://icv-api.vercel.app — HTTP 402 (errori consecutivi: 0)
 - [ATTENZIONE] https://il-geniodellostreaming.guru — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.gratis — HTTP 403 (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.place — HTTP 403 (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingunity.day — HTTP 403 (errori consecutivi: 0)
 Stati tecnici preservati fuori dalle sorgenti: 3

@@ -1,4 +1,4 @@
-Aggiornamento UTC: 2026-12-24T10:26:44.217747+00:00
+Aggiornamento UTC: 2026-12-25T10:37:55.657152+00:00
 Sorgenti configurate: 4
 Sorgenti riuscite: 4
 Sorgenti non raggiungibili: 0
@@ -8,12 +8,12 @@ Voci escluse dalla blacklist: 4
 Voci escluse automaticamente: 1
 Domini esclusi dalla blacklist: 1337x.to, guarda-serie.ovh, i5hs.k9vo.com, rargb.to
 Domini esclusi automaticamente: animeunity.so
-Siti unici: 20
+Siti unici: 17
 Ordinamento: alfabetico per dominio
 Protezione con lista precedente: no
-Siti sottoposti a controllo tecnico: 21
+Siti sottoposti a controllo tecnico: 18
 Siti saltati perché in blacklist manuale: 4
-Avvisi tecnici: 14
+Avvisi tecnici: 8
 Errori tecnici: 1
 Domini auto-esclusi: 1
 Rapporto tecnico: site-health.txt
