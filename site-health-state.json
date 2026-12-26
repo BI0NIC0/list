@@ -1,118 +1,165 @@
 {
+  "adi.altadefinizionex.bid": {
+    "consecutive_errors": 0,
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
+    "last_detail": "protezione anti-bot",
+    "last_level": "ATTENZIONE"
+  },
   "altadefinizionex.pw": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "protezione anti-bot",
     "last_level": "ATTENZIONE"
   },
   "animesaturn.net": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "HTTP 200",
     "last_level": "OK"
   },
+  "animeunity.cv": {
+    "consecutive_errors": 0,
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
+    "last_detail": "HTTP 403",
+    "last_level": "ATTENZIONE"
+  },
   "animeunity.so": {
-    "consecutive_errors": 66,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "consecutive_errors": 67,
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "timeout oltre 12 secondi",
     "last_level": "ERRORE"
   },
   "animeworld.ac": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "HTTP 200",
     "last_level": "OK"
   },
   "casa-cinema.fun": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "protezione anti-bot",
     "last_level": "ATTENZIONE"
   },
   "cb01one.life": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "protezione anti-bot",
     "last_level": "ATTENZIONE"
   },
   "cine-blog01.info": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "protezione anti-bot",
     "last_level": "ATTENZIONE"
   },
   "eurostream.buzz": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "HTTP 200",
     "last_level": "OK"
   },
   "eurostreaming.design": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "HTTP 301",
     "last_level": "OK"
   },
   "eurostreamings.digital": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "HTTP 200",
     "last_level": "OK"
   },
+  "film-pertutti.info": {
+    "consecutive_errors": 0,
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
+    "last_detail": "protezione anti-bot",
+    "last_level": "ATTENZIONE"
+  },
   "filmsenzalimit.uno": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "protezione anti-bot",
     "last_level": "ATTENZIONE"
   },
   "guardaplay.autos": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "HTTP 200",
     "last_level": "OK"
   },
   "guardaseriex.fun": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "protezione anti-bot",
     "last_level": "ATTENZIONE"
   },
+  "guardoserie.rent": {
+    "consecutive_errors": 76,
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
+    "last_detail": "timeout oltre 12 secondi",
+    "last_level": "ERRORE"
+  },
   "icv-api.vercel.app": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "HTTP 402",
     "last_level": "ATTENZIONE"
   },
   "il-geniodellostreaming.guru": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
+    "last_detail": "protezione anti-bot",
+    "last_level": "ATTENZIONE"
+  },
+  "qfind.net": {
+    "consecutive_errors": 0,
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
+    "last_detail": "HTTP 200",
+    "last_level": "OK"
+  },
+  "strada101.club": {
+    "consecutive_errors": 0,
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "protezione anti-bot",
     "last_level": "ATTENZIONE"
   },
   "streamingcommunityz.gratis": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
+    "last_detail": "reindirizza verso streamingcommunityz.prof",
+    "last_level": "ATTENZIONE"
+  },
+  "streamingcommunityz.llc": {
+    "consecutive_errors": 0,
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
+    "last_detail": "HTTP 200",
+    "last_level": "OK"
+  },
+  "streamingcommunityz.prof": {
+    "consecutive_errors": 0,
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "HTTP 200",
     "last_level": "OK"
   },
   "streamingunity.day": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
+    "last_detail": "HTTP 200",
+    "last_level": "OK"
+  },
+  "tantifilm.be": {
+    "consecutive_errors": 0,
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "HTTP 200",
     "last_level": "OK"
   },
   "toastflix.stremio-italia.eu": {
     "consecutive_errors": 0,
-    "last_checked_utc": "2026-12-25T10:38:08.153920+00:00",
+    "last_checked_utc": "2026-12-26T10:04:17.807879+00:00",
     "last_detail": "HTTP 200",
     "last_level": "OK"
-  },
-  "guardoserie.rent": {
-    "consecutive_errors": 75,
-    "last_checked_utc": "2026-12-19T09:16:13.866086+00:00",
-    "last_detail": "timeout oltre 12 secondi",
-    "last_level": "ERRORE",
-    "present_in_candidates": false
   },
   "cb01uno.webiste": {
     "consecutive_errors": 4,
