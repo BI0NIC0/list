@@ -1,27 +1,30 @@
-Controllo UTC: 2026-12-27T10:20:58.540542+00:00
-Siti controllati: 26
+Controllo UTC: 2026-12-28T11:36:17.729001+00:00
+Siti controllati: 28
 Siti saltati perché in blacklist manuale: 4
-OK: 9
-Attenzione: 16
+OK: 8
+Attenzione: 19
 Errori: 1
 Domini auto-esclusi: 1
 Soglia auto-esclusione: 2 errori tecnici consecutivi
 Nota: il risultato dipende dalla rete del runner GitHub e può differire da quello visibile in Italia.
 
 Anomalie rilevate:
-- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 68)
+- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 69)
 - [ATTENZIONE] https://adi.altadefinizionex.bid — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://altadefinizionex.pw — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://animeunity.cv — HTTP 403 (errori consecutivi: 0)
 - [ATTENZIONE] https://casa-cinema.fun — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.life — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://cb01one.world — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cine-blog01.info — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://eurostream.buzz — HTTP 403 (errori consecutivi: 0)
 - [ATTENZIONE] https://film-pertutti.info — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://filmsenzalimit.uno — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://guardaseriex.fun — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://icv-api.vercel.app — HTTP 402 (errori consecutivi: 0)
 - [ATTENZIONE] https://il-geniodellostreaming.guru — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://strada101.club — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://streamingcommunityz.giving — HTTP 403 (errori consecutivi: 0)
 - [ATTENZIONE] https://streamingcommunityz.gratis — HTTP 403 (errori consecutivi: 0)
 - [ATTENZIONE] https://streamingcommunityz.llc — HTTP 403 (errori consecutivi: 0)
 - [ATTENZIONE] https://streamingcommunityz.prof — HTTP 403 (errori consecutivi: 0)

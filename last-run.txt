@@ -1,4 +1,4 @@
-Aggiornamento UTC: 2026-12-27T10:20:45.303072+00:00
+Aggiornamento UTC: 2026-12-28T11:36:05.139162+00:00
 Sorgenti configurate: 4
 Sorgenti riuscite: 3
 Sorgenti non raggiungibili: 1
@@ -8,14 +8,14 @@ Voci escluse dalla blacklist: 4
 Voci escluse automaticamente: 1
 Domini esclusi dalla blacklist: 1337x.to, guarda-serie.ovh, i5hs.k9vo.com, rargb.to
 Domini esclusi automaticamente: animeunity.so
-Siti unici: 25
+Siti unici: 27
 Ordinamento: alfabetico per dominio
 Protezione con lista precedente: sì
 Errori temporanei:
 - https://r.jina.ai/http://www.epgitalia.tv/wp-content/uploads/lista_domini.txt — sorgente non raggiungibile dopo 3 tentativi: HTTP Error 401: Unauthorized
-Siti sottoposti a controllo tecnico: 26
+Siti sottoposti a controllo tecnico: 28
 Siti saltati perché in blacklist manuale: 4
-Avvisi tecnici: 16
+Avvisi tecnici: 19
 Errori tecnici: 1
 Domini auto-esclusi: 1
 Rapporto tecnico: site-health.txt
