@@ -1,28 +1,23 @@
-Controllo UTC: 2026-12-29T11:02:27.882856+00:00
-Siti controllati: 29
+Controllo UTC: 2026-12-30T10:48:21.043312+00:00
+Siti controllati: 19
 Siti saltati perché in blacklist manuale: 4
-OK: 13
-Attenzione: 14
+OK: 8
+Attenzione: 9
 Errori: 2
-Domini auto-esclusi: 2
+Domini auto-esclusi: 1
 Soglia auto-esclusione: 2 errori tecnici consecutivi
 Nota: il risultato dipende dalla rete del runner GitHub e può differire da quello visibile in Italia.
 
 Anomalie rilevate:
-- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 70)
-- [ERRORE] https://guardoserie.rent — timeout oltre 12 secondi (errori consecutivi: 77)
+- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 71)
+- [ERRORE] https://guardaplay.autos — timeout oltre 12 secondi (errori consecutivi: 1)
 - [ATTENZIONE] https://altadefinizionex.pw — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://casa-cinema.fun — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://cb01one.life — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.world — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://cine-blog01.info — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://film-pertutti.info — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://cine-blog01.ink — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://filmsenzalimit.uno — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://guardaseriex.fun — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://icv-api.vercel.app — HTTP 402 (errori consecutivi: 0)
 - [ATTENZIONE] https://il-geniodellostreaming.guru — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://strada101.club — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.giving — reindirizza verso streamingcommunityz.charity (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.gratis — reindirizza verso streamingcommunityz.charity (errori consecutivi: 0)
-- [ATTENZIONE] https://vedi.altadefinizionex.loan — protezione anti-bot (errori consecutivi: 0)
-Stati tecnici preservati fuori dalle sorgenti: 2
+- [ATTENZIONE] https://streamingcommunityz.giving — reindirizza verso streamingcommunityz.services (errori consecutivi: 0)
+Stati tecnici preservati fuori dalle sorgenti: 3
