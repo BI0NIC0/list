@@ -1,29 +1,33 @@
-Controllo UTC: 2026-12-31T11:00:04.199172+00:00
-Siti controllati: 29
+Controllo UTC: 2027-01-01T11:09:32.906162+00:00
+Siti controllati: 28
 Siti saltati perché in blacklist manuale: 4
-OK: 12
-Attenzione: 15
-Errori: 2
-Domini auto-esclusi: 2
+OK: 7
+Attenzione: 18
+Errori: 3
+Domini auto-esclusi: 1
 Soglia auto-esclusione: 2 errori tecnici consecutivi
 Nota: il risultato dipende dalla rete del runner GitHub e può differire da quello visibile in Italia.
 
 Anomalie rilevate:
-- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 72)
-- [ERRORE] https://guardoserie.rent — timeout oltre 12 secondi (errori consecutivi: 78)
+- [ERRORE] https://www.animeunity.so — timeout oltre 12 secondi (errori consecutivi: 73)
+- [ERRORE] https://guardaplay.autos — timeout oltre 12 secondi (errori consecutivi: 1)
+- [ERRORE] https://guardaplay.beauty — timeout oltre 12 secondi (errori consecutivi: 1)
 - [ATTENZIONE] https://altadefinizionex.pw — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://animeunity.cv — HTTP 403 (errori consecutivi: 0)
 - [ATTENZIONE] https://casa-cinema.fun — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cb01one.world — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://cine-blog01.ink — protezione anti-bot (errori consecutivi: 0)
+- [ATTENZIONE] https://eurostream.buzz — HTTP 403 (errori consecutivi: 0)
 - [ATTENZIONE] https://film-pertutti.info — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://filmsenzalimit.uno — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://guardaplay.autos — reindirizza verso guardaplay.beauty (errori consecutivi: 0)
 - [ATTENZIONE] https://guardaseriex.fun — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://icv-api.vercel.app — HTTP 402 (errori consecutivi: 0)
 - [ATTENZIONE] https://il-geniodellostreaming.guru — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://ita.altadefinizionex.boats — protezione anti-bot (errori consecutivi: 0)
 - [ATTENZIONE] https://strada101.club — protezione anti-bot (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.giving — reindirizza verso streamingcommunityz.tours (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.llc — reindirizza verso streamingcommunityz.tours (errori consecutivi: 0)
-- [ATTENZIONE] https://streamingcommunityz.services — reindirizza verso streamingcommunityz.tours (errori consecutivi: 0)
-Stati tecnici preservati fuori dalle sorgenti: 2
+- [ATTENZIONE] https://streamingcommunityz.giving — HTTP 403 (errori consecutivi: 0)
+- [ATTENZIONE] https://streamingcommunityz.llc — HTTP 403 (errori consecutivi: 0)
+- [ATTENZIONE] https://streamingcommunityz.services — HTTP 403 (errori consecutivi: 0)
+- [ATTENZIONE] https://streamingcommunityz.tours — HTTP 403 (errori consecutivi: 0)
+- [ATTENZIONE] https://streamingunity.day — HTTP 403 (errori consecutivi: 0)
+Stati tecnici preservati fuori dalle sorgenti: 3
